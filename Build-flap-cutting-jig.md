@@ -1,30 +1,30 @@
 Each of the flaps in the unit need to have a notch cut out of both sides to create a "pin" that fits into the flap spool and allows it to flip freely.
 
-![flap with notches cut](TODO)
+![flap with notches cut](images/flapCuttingJig/flaps.jpg)
 
-This needs to be done consistently for all 40 flaps, so we'll first create a jig for the [badge slot punch](http://www.amazon.com/gp/product/B009YDRRB4) to hold the flap in a precise position while cutting it. The jig will eventually look like this, with the 2 alignment edges highlighted:
+This needs to be done consistently for all 40 flaps, so we'll first create a jig for the [badge slot punch](http://www.amazon.com/gp/product/B009YDRRB4) to hold the flap in a precise position while cutting it. The jig will eventually look like this:
 
-![badge punch with alignment jig](TODO)
+![badge punch with alignment jig](images/flapCuttingJig/complete1.jpg)
 
 To build this, start by taking half a PVC card (or any spare ID or credit card you may have laying around), insert it all the way to the back of the punch, and punch a slot in the center. While the punch is still engaged (holding the card in place), take your X-Acto knife and lightly score the top of the card along the outer edges of the punch (just enough to mark it).
 
-![punched card with marked edges](TODO)
+![punched card with marked edges](images/flapCuttingJig/punched.jpg)
 
 Take the card and a ruler and score it along the 2 lines you marked (cut about 1/3 of the way through the card thickness, but err on the side of cutting less). Then align the ruler with the flat edge of the punched slot nearest the card edge and use the knife to fully cut the card from the right side of the punched slot to the right edge of the card. Then turn the ruler 90 degrees and place it ~1-2mm outside the left side of the punched slot (this determines the thickness of the flap "pin") and cut from the bottom edge of the slot to the top of the card. 
 
-![punched card with scores and cuts](TODO)
+![punched card with scores and cuts](images/flapCuttingJig/scoresAndCuts.jpg)
 
 Connect those 2 cuts so that the upper right section of the card can be removed entirely:
 
-![punched card with section moved](TODO)
+![punched card with section moved](images/flapCuttingJig/scoresAndCuts2.jpg)
 
 Fold the card 90 degrees away from you along the 2 scored edges:
 
-![folded jig](TODO)
+![folded jig](images/flapCuttingJig/folded.jpg)
 
 Insert the jig into the punch (the same orientation you originally punched it), and tape it into place:
 
-![folded jig in punch](TODO) ![folded jig in punch 2](TODO)
-![taped jig in punch](TODO) ![taped jig in punch 2](TODO)
+![folded jig in punch](images/flapCuttingJig/complete1.jpg) ![folded jig in punch 2](images/flapCuttingJig/complete2.jpg)
+![taped jig in punch](images/flapCuttingJig/complete3.jpg) ![taped jig in punch 2](images/flapCuttingJig/complete4.jpg)
 
 Your flap-cutting jig is complete!
