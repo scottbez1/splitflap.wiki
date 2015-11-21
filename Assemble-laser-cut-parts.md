@@ -32,6 +32,7 @@ The final remaining bushing fits into the other side of the spool. Set this asid
 ## Enclosure
 
 The enclosure consists of 5 pieces:
+
 1. Bottom - has the laser-etched label, with 3 and 5 protruding tabs on the right and left sides, respectively.
 1. Top - the smallest enclosure piece, with 3 protruding tabs on either side.
 1. Left - the larger of the two sides, with holes for the 5mm spool rod, idler gear bolt, and motor mount.
