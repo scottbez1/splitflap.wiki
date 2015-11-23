@@ -63,3 +63,5 @@ All of the enclosure pieces attach to one another using captive-nut joints.
 Leave the front for last so that you can hold the spool in place while inserting the 5mm rod.
 
 <img src="images/assembled.jpg" width="320" alt="assembled" />
+
+Continue to [[Build a flap-cutting jig|Build-flap-cutting-jig]]
