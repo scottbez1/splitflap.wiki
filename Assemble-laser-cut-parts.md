@@ -26,7 +26,7 @@ Then slide the spool gear onto the end, followed by another bushing:
 
 <img src="images/assembly/spool4.jpg" width="320" alt="spool with gear" />
 
-The final remaining bushing fits into the other side of the spool. Set the spool aside for now (don't worry about the flaps - they'll be attached at the very end.
+The final remaining bushing fits into the other side of the spool. Set the spool aside for now (don't worry about the flaps - they'll be attached at the very end).
 
 ## Motor gear
 
@@ -54,7 +54,7 @@ The enclosure consists of 5 pieces:
 
 Before assembling the enclosure, attach the motor and idler gear to the left side. The idler gear is mounted using an M4 bolt, with a nut on either side of the MDF panel to hold the bolt in place while allowing the idler to spin freely.
 
-<img src="images/assembly/gearsMounted.jpg" width"320" alt="left side mechanism" />
+<img src="images/assembly/gearsMounted.jpg" width="320" alt="left side mechanism" />
 
 All of the enclosure pieces attach to one another using captive-nut joints.
 
