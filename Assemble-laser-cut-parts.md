@@ -26,8 +26,21 @@ Then slide the spool gear onto the end, followed by another bushing:
 
 <img src="images/assembly/spool4.jpg" width="320" alt="spool with gear" />
 
-The final remaining bushing fits into the other side of the spool. Set this aside for now.
+The final remaining bushing fits into the other side of the spool. Set the spool aside for now (don't worry about the flaps - they'll be attached at the very end.
 
+## Motor gear
+
+The driving gear comes from two pieces: the gear itself and a bushing, each of which is keyed to press-fit onto the double-slotted shaft of the 28BYJ-48 motor. To align these when gluing them together, cut a small rectangle of a spare PVC card that's 10mm wide and insert it into the notch:
+
+<img src="images/assembly/gear1.jpg" width="320" alt="gear with alignment card" />
+
+Then lightly apply wood glue to one side of the bushing.
+
+<img src="images/assembly/gear2.jpg" width="320" alt="motor bushing with glue" />
+
+Finally, slide the bushing onto the card and clamp the pieces together until the glue dries.
+
+<img src="images/assembly/gear3.jpg" width="320" alt="assembled motor gear" />
 
 ## Enclosure
 
@@ -39,6 +52,14 @@ The enclosure consists of 5 pieces:
 1. Right - the smaller of the two sides.
 1. Front - mostly consists of the large rectangular viewing window.
 
-All of these pieces attach to one another using captive-nut joints:
+Before assembling the enclosure, attach the motor and idler gear to the left side. The idler gear is mounted using an M4 bolt, with a nut on either side of the MDF panel to hold the bolt in place while allowing the idler to spin freely.
+
+<img src="images/assembly/gearsMounted.jpg" width"320" alt="left side mechanism" />
+
+All of the enclosure pieces attach to one another using captive-nut joints.
 
 <img src="images/assembly/captiveNut.jpg" width="320" alt="captive nut joint" />
+
+Leave the front for last so that you can hold the spool in place while inserting the 5mm rod.
+
+<img src="images/assembled.jpg" width="320" alt="assembled" />
