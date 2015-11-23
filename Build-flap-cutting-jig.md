@@ -29,3 +29,5 @@ Insert the jig into the punch (the same orientation you originally punched it), 
 <img src="images/flapCuttingJig/complete3.jpg" width="320" alt="folded jig in punch 3" /> <img src="images/flapCuttingJig/complete4.jpg" width="320" alt="folded jig in punch 4" />
 
 Your flap-cutting jig is complete!
+
+Continue to [[Cut flaps]]
