@@ -32,4 +32,4 @@ Do this with 20 cards to get 40 half-cards. Then take each half-card and use the
 
  The punched holes may not be completely clean (e.g. some material left outside the hole) but that's ok. Take some diagonal cutters to clip off the excess material and clean up the top/bottom of the punched notch.
 
-<img src="images/flaps/clipCard.jpg" width="320" alt="clipping card with diagonal cutters" />
+<img src="images/flaps/clipCard.jpg" width="320" alt="clipping card with diagonal cutters" /> <img src="images/flapCuttingJig/flaps.jpg" width="320" alt="final cut flaps" />
