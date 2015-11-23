@@ -1,6 +1,6 @@
 All of the parts will arrive as a single laser cut sheet:
 
-![sheet of laser cut parts](images/assembly/laserSheet.jpg)
+<img src="images/assembly/laserSheet.jpg" width="320" alt="sheet of laser cut parts" />
 
 Pop out all of the pieces.
 
