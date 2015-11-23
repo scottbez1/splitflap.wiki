@@ -20,7 +20,7 @@ You should get a nice clean line, which doesn't have to be too deep.
 
 <img src="images/flaps/card2.jpg" width="320" alt="card with score line" />
 
-Bend the card away from the cut until it's folded back on itself, then straighten and bend the opposite direction until it snaps.
+Bend the card away from the cut until it's folded back on itself, making sure that the ends of the card match up with each other (otherwise adjust the ruler alignment to correct for this). Then straighten the card and bend the opposite direction until it snaps in half.
 
 <img src="images/flaps/card3.jpg" width="320" alt="folded card" />
 <img src="images/flaps/card4.jpg" width="320" alt="folded card 2" />
