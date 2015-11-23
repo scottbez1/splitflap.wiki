@@ -1,0 +1,35 @@
+To cut the flaps from CR80 PVC cards, they first need to be cut in half. You could probably do this with a paper guillotine, but I don't own one so I made a jig to score them with a utility knife and then snap them in half.
+
+Start by putting 3 nails into a scrap piece of wood to hold the card in place:
+
+<img src="images/flaps/cardPins.jpg" height="320" alt="nails to align card" />
+
+Then, on either side of the working area, place a card or two (I used a PVC card plus a business card) to elevate a ruler which will be clamped in place as a straight edge for scoring.
+
+<img src="images/flaps/ruler.jpg" height="320" alt="ruler placement" />
+
+Make sure the ruler is clamped exactly 1/2 card length away from the two top nails:
+
+<img src="images/flaps/rulerCaliper.jpg" height="320" alt="ruler alignment" />
+
+Then slide a blank card under the ruler and hold it tightly against the nails while scoring along the ruler edge.
+
+<img src="images/flaps/card1.jpg" height="320" alt="card to be cut" />
+
+You should get a nice clean line, which doesn't have to be too deep. 
+
+<img src="images/flaps/card2.jpg" height="320" alt="card with score line" />
+
+Bend the card away from the cut until it's folded back on itself, then straighten and bend the opposite direction until it snaps.
+
+<img src="images/flaps/card3.jpg" height="320" alt="folded card" />
+<img src="images/flaps/card4.jpg" height="320" alt="folded card 2" />
+
+Do this with 20 cards to get 40 half-cards. Then take each half-card and use the [[flap cutting jig|Build flap cutting jig]] to punch a notch out of each side.
+
+<img src="images/flaps/punchedCard.jpg" height="320" alt="punched card" />
+<img src="images/flaps/punchedCardStack.jpg" height="320" alt="stack of punched cards" />
+
+ The punched holes may not be completely clean (e.g. some material left outside the hole) but that's ok. Take some diagonal cutters to clip off the excess material and clean up the top/bottom of the punched notch.
+
+<img src="images/flaps/clipCard.jpg" height="320" alt="clipping card with diagonal cutters" />
