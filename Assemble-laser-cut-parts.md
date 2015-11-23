@@ -4,7 +4,7 @@ All of the parts will arrive as a single laser cut sheet:
 
 Pop out all of the pieces.
 
-![stack of laser cut parts](images/assembly/laserPieces.jpg)
+<img src="images/assembly/laserPieces.jpg" width="320" alt="stack of laser cut parts" />
 
 Make sure you peel off the backing tape from all pieces for a cleaner outer surface and to make sure the pieces fit together with the right tolerances.
 
@@ -12,19 +12,19 @@ Make sure you peel off the backing tape from all pieces for a cleaner outer surf
 
 First put together the 4 spool struts which form the central structure of the spool.
 
-![spool struts](images/assembly/spool1.jpg)
+<img src="images/assembly/spool1.jpg" width="320" alt="spool struts" />
 
 Then slide the 2 spool disks onto either side of the spool struts.
 
-![spool struts with disks](images/assembly/spool2.jpg)
+<img src="images/assembly/spool2.jpg" width="320" alt="spool struts with disks" />
 
-Turn the spool on its side with the longer strut taps facing up and drop one bushing into the center of the strut tabs:
+Turn the spool on its end with the longer strut taps facing up and drop one bushing into the center of the strut tabs:
 
-![spool with bushing](images/assembly/spool3.jpg)
+<img src="images/assembly/spool3.jpg" width="320" alt="spool with bushing" />
 
 Then slide the spool gear onto the end, followed by another bushing:
 
-![spool with gear](images/assembly/spool4.jpg)
+<img src="images/assembly/spool4.jpg" width="320" alt="spool with gear" />
 
 The final remaining bushing fits into the other side of the spool. Set this aside for now.
 
@@ -41,4 +41,4 @@ The enclosure consists of 5 pieces:
 
 All of these pieces attach to one another using captive-nut joints:
 
-![captive nut joint](images/assembly/captiveNut.jpg)
+<img src="images/assembly/captiveNut.jpg" width="320" alt="captive nut joint" />
