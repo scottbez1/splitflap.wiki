@@ -6,3 +6,4 @@
 1. [[Assemble laser cut parts]]
 1. [[Build flap cutting jig]]
 1. [[Cut flaps]]
+1. [[Apply flap stickers]]
