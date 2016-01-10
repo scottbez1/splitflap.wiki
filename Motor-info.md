@@ -11,4 +11,5 @@ I originally used the most common 5V variety, but later switched to a 12V versio
 
 The difference in internal gear ratio was particularly surprising to me, but after doing a number of full-revolution tests I'm fairly certain that the difference is accurate. It's also worth noting that although the product photo for the 12V model showed a [different, 4-hole mounting bracket](http://g01.a.alicdn.com/kf/HTB18za0KFXXXXaJXXXXq6xXFXXXd/-28BYJ-48-Valve-Gear-Stepper-Motor-DC-12V-4-Phase-Step-Motor-Reduction.jpg), the motors I actually received had the normal 2-hole mounting bracket. I'm not sure whether this discrepancy is typical.
 
-![5V and 12V motors side by side](TODO)
+<img src="images/motors5v12v.jpg" width="320" alt="5V and 12V motors side by side" />
+
