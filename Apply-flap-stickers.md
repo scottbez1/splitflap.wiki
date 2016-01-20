@@ -1,9 +1,9 @@
 Applying the letter stickers to each of the 40 flaps is a painstaking, slow process. After a bit of practice, it still took me about 1.5 hours and a lot of patience to apply all the stickers to a new set of flaps [video time-lapse](https://www.youtube.com/watch?v=N_ifOY9FLs8).
 
 
-I've found it's easiest to keep the order correct by starting with all but two of the (empty) flaps already on the spool. You can add/remove flaps on the spool by gently pinching the flap so the middle of the flap bows away from the spool's center. This will cause the pins to move inward enough to slide the flap into or out of place:
+I've found it's easiest to keep the order correct by starting with all but two of the (empty) flaps already on the spool. You can add/remove flaps on the spool by gently squeezing the flap so the middle of the flap bows away from the spool's center: hold your index finger in a cup shape underneath the flap so only the flap's edges touch your finger, and then press your thumb into the center so the flap bends to follow the contour of your index finger. This will cause the pins to move inward enough to slide the flap into or out of place:
 
-(photo of adding/removing flap here)
+<img src="images/flaps/addRemoveSpool.jpg" width="320" alt="Gently bend the flap to add/remove it from the spool" />
 
 Start with just 2 empty flaps off the spool, flat on your workspace arranged as they would be on the spool (vertically mirroring each other, with the pins in the middle).
 
