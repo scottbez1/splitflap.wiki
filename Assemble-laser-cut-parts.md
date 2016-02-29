@@ -64,4 +64,21 @@ Leave the front for last so that you can hold the spool in place while inserting
 
 <img src="images/assembled.jpg" width="320" alt="assembled" />
 
+## Flap backstop
+
+In order to stop the bottom flaps from swinging back and forth and instead sit firmly in place after flipping down, we use a bolt as a backstop. This also helps the flaps make a louder sound when they flip down against the lower flaps.
+
+As a precaution to avoid scratching the flaps, first take some heatshrink tubing and form it to the bolt's threads:
+
+<img src="images/assembly/backstop1.jpg" width="320" alt="heatshrink tubing for backstop" />
+
+Once heated the tubing should fit tightly around the threads and provide a smooth surface for the flaps to slide against:
+
+<img src="images/assembly/backstop2.jpg" width="320" alt="heatshrink tubing for backstop" />
+
+Allow the tubing to cool, and unscrew it from the bolt. Place the bolt in the lower slot in the left side of the enclosure (the shorter side) facing inward, and secure it in place with a nut. Then screw the formed heatshrink tubing back onto the end of the bolt to cover the exposed threads. You can loosen and slide the bolt forward or backward to the appropriate position.
+
+<img src="images/assembly/backstop3.jpg" width="320" alt="backstop mounted in place" />
+
+
 Continue to [[Build a flap-cutting jig|Build-flap-cutting-jig]]
