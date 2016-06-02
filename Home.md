@@ -7,3 +7,5 @@
 1. [[Build flap cutting jig]]
 1. [[Cut flaps]]
 1. [[Apply flap stickers]]
+1. Order PCBs
+1. Build [[Electronics]]
