@@ -20,8 +20,6 @@ The IR reflectance sensor (tiny black dot in the bottom left of the board) lines
 
 **IMPORTANT NOTE:** The hole in the flap gear currently (as of 6/2/2016) doesn't exist in the 3d/lasercut model -- see [Issue 9](https://github.com/scottbez1/splitflap/issues/9). So until that's resolved, you'll need to drill the hole yourself:
 
-<img src="images/electronics/gearHole1.jpg" height="320" alt="center punch hole location" />
-<img src="images/electronics/gearHole2.jpg" height="320" alt="center punch hole location" />
 <img src="images/electronics/gearHole3.jpg" height="320" alt="drill hole" />
 
 As a final step when drilling the hole manually, I had to darken the inner walls of the hole with black marker to make sure the sensor detected it properly:
