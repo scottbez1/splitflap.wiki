@@ -45,7 +45,7 @@ Finally, we'll solder the right-angle pin headers. HOWEVER, it's important that 
 
 <img src="images/electronics/connector.jpg" height="320" alt="connector soldered from the TOP side!" />
 
-(If those pins extended past the bottom of the board they would prevent it from sitting flush against the side of the flap module)
+(If those pins stuck through the bottom of the board they would prevent it from sitting flush)
 
 # Building a controller board
 TODO
