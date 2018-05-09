@@ -1,17 +1,76 @@
-# Parts for v0.2
+# Parts for v0.3
 ## Laser-cut parts
-First, download the stable design files for v0.2 from [[Releases]].
-(COMING SOON)
+(Work In Progress)
+* Download the stable design files from [[Releases]].
+* Go to [Ponoko](https://www.ponoko.com/) and sign up for an account.
+* Within your [Ponoko account](https://www.ponoko.com/make) page, click on the "My Factory" tab.
+* Click on the button "Make a new design" and upload the SVG file. 
+* Select the following options when prompted:
 
-## Hardware
-(COMING SOON)
+| Option        | Selection     |
+| --- | --- |
+| Material Type | Wood          |
+| Material      | MDF - Natural |
+| Thickness     | 3.2 mm        |
+| Material Size | P2 or P3      |
+
+* Selection of Material Size will be driven by the number of modules you wish to make.
+  * P2 will make # modules.
+  * P3 will make # modules.
+* All orders over $100 receive free shipping, which can be a significant part of the cost.
+* First time Ponoko accounts may receive a $20 off discount,though must be used 10 days of opening account.
+
+| Item              | Sub-total |
+| --- | --- |
+| Laser (P2)        | $30.53    |
+| Material (P2)     | $5.00     |
+| Shipping          | $17.90    |
+| Total:            | $53.43    |
+| Total w/ discount | $33.43    |
+
+## Hardware & Consumables
+(Work In Progress)
+
+| QTY |Description                                                             | Fastenal #       | Sub-total |
+| --- | --- | --- | --- |
+| 12  |M4x12mm ISO 7380 Hex Drive Button Socket Cap Screw, A2-70 Stainless     | MB2530012A20000  | $1.25     |
+| 12  |M4 DIN 934 Finish Hex Nut, A2 Stainless Steel                           | MN2530000A20000  | $0.67     |
+|     |                                                                        | Total:           | $1.92     |
 
 ## Tools
 (COMING SOON)
 
-## PCB/Electronics
+## PCB/Electronics 
+(Work In Progress)
 
-### PCB (COMING SOON)
+### PCB
+
+* Download the stable design files from [[Releases]]
+* Go to [Seeed Studio](https://www.seeedstudio.com/fusion_pcb.html)
+* Upload pcb_gerber.zip
+* Options will either remain as default, or be automatically populated. 
+
+| Option               | Selection  | Option                              | Selection |
+| --- | --- | --- | --- |
+| Base Material        | FR-4 TG130 | Minimum Solder Mask Dam             | 0.4 mm    |
+| No. of Layers        | 2 layers   | Copper Weight                       | 1 oz.     |
+| PCB Dimensions       | 48.0*96.0  | Minimum Drill Hole Size             | 0.3 mm    |
+| PCB Quantity         | 10         | Trace Width/Spacing                 | 6/6 mil   |
+| No. of Diff. Designs | 1          | Blind or Buried Bias                | No        |
+| PCB Thickness        | 1.6        | Plated Half-holes/Castellated Holes | No        |
+| PCB Color            | Green      | Impedance Control                   | No        |
+| Surface Finish       | HASL       |                                     |           |
+
+* Selecting a quantity of 10 is ideal on a per part basis. This per unit cost jumps when selecting 15 or more, and this per unit price won't be reached until when ordering 1000 units.
+* Add item to your cart and proceed to checkout. You will need to log in or create an account
+* DHL is a good balance of price and shipping time.
+* Each board will make one controller or two sensor boards. 
+
+| Item     | Sub-total |
+| --- | --- |
+| PCB      | $4.90     |
+| Shipping | $22.68    |
+| Total:   | $27.58    |
 
 ### Controller Board 
 
