@@ -4,8 +4,8 @@
 * Download the stable design files from [[Releases]].
 * Go to [Ponoko](https://www.ponoko.com/) and sign up for an account.
 * Within your [Ponoko account](https://www.ponoko.com/make) page, click on the "My Factory" tab.
-* Click on the button "Make a new design" and upload the SVG file. 
-* Select the following options when prompted:
+* Click on "Make a new design" and upload the SVG file. 
+* Add materials and select the following options when prompted:
 
 | Option        | Selection     |
 | --- | --- |
