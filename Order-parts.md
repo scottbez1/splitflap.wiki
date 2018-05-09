@@ -61,8 +61,8 @@
 | PCB Color            | Green      | Impedance Control                   | No        |
 | Surface Finish       | HASL       |                                     |           |
 
-* Selecting a quantity of 10 is ideal on a per part basis. This per unit cost jumps when selecting 15 or more, and this per unit price won't be reached until when ordering 1000 units.
-* Add item to your cart and proceed to checkout. You will need to log in or create an account
+* Selecting a quantity of 10 is ideal on a per part basis. The per unit cost jumps when selecting 15 or more, and this per unit price won't be reached again until when ordering 1000 units.
+* Add item to your cart and proceed to checkout. You will need to log in or create an account.
 * DHL is a good balance of price and shipping time.
 * Each board will make one controller or two sensor boards. 
 
