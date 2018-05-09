@@ -18,7 +18,7 @@
   * P2 will make # modules.
   * P3 will make # modules.
 * All orders over $100 receive free shipping, which can be a significant part of the cost.
-* First time Ponoko accounts may receive a $20 off discount, though it must be used 10 days of opening account.
+* First time Ponoko accounts may receive a $20 off discount, though it must be used within 10 days of opening account.
 
 | Item              | Sub-total |
 | --- | --- |
