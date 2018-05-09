@@ -18,7 +18,7 @@
   * P2 will make # modules.
   * P3 will make # modules.
 * All orders over $100 receive free shipping, which can be a significant part of the cost.
-* First time Ponoko accounts may receive a $20 off discount,though must be used 10 days of opening account.
+* First time Ponoko accounts may receive a $20 off discount, though it must be used 10 days of opening account.
 
 | Item              | Sub-total |
 | --- | --- |
@@ -31,11 +31,11 @@
 ## Hardware & Consumables
 (Work In Progress)
 
-| QTY |Description                                                             | Fastenal #       | Sub-total |
+| QTY | Description                                                             | Fastenal #       | Sub-total |
 | --- | --- | --- | --- |
-| 12  |M4x12mm ISO 7380 Hex Drive Button Socket Cap Screw, A2-70 Stainless     | MB2530012A20000  | $1.25     |
-| 12  |M4 DIN 934 Finish Hex Nut, A2 Stainless Steel                           | MN2530000A20000  | $0.67     |
-|     |                                                                        | Total:           | $1.92     |
+| 12  | M4x12mm ISO 7380 Hex Drive Button Socket Cap Screw, A2-70 Stainless     | MB2530012A20000  | $1.25     |
+| 12  | M4 DIN 934 Finish Hex Nut, A2 Stainless Steel                           | MN2530000A20000  | $0.67     |
+|     |                                                                         | Total:           | $1.92     |
 
 ## Tools
 (COMING SOON)
