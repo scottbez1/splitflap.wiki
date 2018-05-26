@@ -2,7 +2,13 @@ Each of the flaps in the unit need to have a notch cut out of both sides to crea
 
 <img src="images/flapCuttingJig/flaps.jpg" width="320" alt="flap with notches cut" />
 
-This needs to be done consistently for all 40 flaps, so we'll first create a jig for the [badge slot punch](http://www.amazon.com/gp/product/B009YDRRB4) to hold the flap in a precise position while cutting it. The jig will eventually look like this:
+This needs to be done consistently for all 40 flaps, so we'll first create a jig for the [badge slot punch](http://www.amazon.com/gp/product/B009YDRRB4) to hold the flap in a precise position while cutting it.
+
+The jig can either be created by hand using a PVC card, or, if you have a 3d printer, can simply be printed ([see below](#3d-printing-a-jig))
+
+## Creating a jig by hand
+
+The jig created from a PVC card will eventually look like this:
 
 <img src="images/flapCuttingJig/complete1.jpg" width="320" alt="badge punch with alignment jig" />
 
@@ -31,3 +37,17 @@ Insert the jig into the punch (the same orientation you originally punched it), 
 Your flap-cutting jig is complete!
 
 Continue to [[Cut flaps]]
+
+
+## 3d printing a jig
+
+If you have a 3d printer, you can print a jig model rather than creating the jig by hand. It will look like this:
+
+<img src="images/flapCuttingJig/printedJig1.jpg" width="320" alt="3d-printed jig" />
+
+To print this jig, open [3d/punch_jig.scad](https://github.com/scottbez1/splitflap/blob/master/3d/punch_jig.scad), render it and export to an STL file. You can use your slicer of choice to prepare the model for 3d printing.
+
+<img src="images/flapCuttingJig/printedJig2.jpg" width="320" alt="3d-rinted jig" /> <img src="images/flapCuttingJig/printedJigModel.png" width="320" alt="Model of the 3d printed jig" />
+
+(Thanks to [@SilentM4X](https://twitter.com/SilentM4X) for the [idea to print the jig](https://twitter.com/SilentM4X/status/974688413373870085)!)
+
