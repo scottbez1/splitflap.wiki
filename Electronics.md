@@ -4,7 +4,7 @@ But even though there are two separate circuits, they're both laid out on a *sin
 
 <img src="images/electronics/pcbSplit.jpg" height="320" alt="PCB split into 2 sensor boards" />
 
-Each flap module needs 1 sensor board, and up to 4 flap modules can share a single controller board. This is what a single sensor and controller board look like when hooked together:
+Each flap module needs 1 sensor board, and up to 4 flap modules can share a single controller board. This is what a single controller and sensor board look like when hooked together:
 
 <img src="images/electronics/controllerAndSensor.jpg" height="320" alt="completed electronics boards" />
 
@@ -15,21 +15,21 @@ The main component of the sensor board is the surface mount GP2S60. It's pretty 
 
 The GP2S60 is a 4-pin SMD component and polarity is important. You'll notice that there are circle and square markings on the back of it -- when the component is in place, each of those symbols should lie directly above the corresponding symbol on the PCB:
 
-<img src="images/electronics/sensor1.jpg" height="320" alt="symbols on the GP2S60 match PCB silkscreen symbols" />
+<img src="images/electronics/sensor1.png" height="320" alt="symbols on the GP2S60 match PCB silkscreen symbols" />
 
 When you've aligned the sensor in the right orientation, use tweezers to hold it in place while soldering each of the 4 corners in turn, making sure not to bridge any of the pins:
 
-<img src="images/electronics/sensor2.jpg" height="320" alt="GP2S60 soldered in place" />
+<img src="images/electronics/sensor2.png" height="320" alt="GP2S60 soldered in place" />
 
 Next is the current-limiting resistor. *Note:* since the sensor board must be able to sit flat against the enclosure wall, the through-hole components MUST be soldered unconventionally from the TOP rather than the bottom of the board (see photo). Leads should be trimmed before soldering to ensure they don't stick out the bottom.
 
-<img src="images/electronics/sensor3.jpg" height="320" alt="soldering the resistor" />
+<img src="images/electronics/sensor3.png" height="320" alt="soldering the resistor" />
 
 Finally, we'll solder the right-angle pin headers. Just like with the resistor, it's important that the pins don't extend through the bottom of the board, so you need to trim them really short and solder them from the top side.
 
-<img src="images/electronics/sensor4.jpg" height="320" alt="trimming connector leads" />
+<img src="images/electronics/sensor4.png" height="320" alt="trimming connector leads" />
 
-<img src="images/electronics/sensor5.jpg" height="320" alt="soldering the connector" />
+<img src="images/electronics/sensor5.png" height="320" alt="soldering the connector" />
 
 # Building a controller board
 The controller board plugs into an Arduino like a shield, and has 4 motor outputs and 4 sensor inputs. 
