@@ -32,7 +32,11 @@ Finally, we'll solder the right-angle pin headers. Just like with the resistor, 
 <img src="images/electronics/sensor5.png" height="320" alt="soldering the connector" />
 
 # Building a controller board
-The controller board plugs into an Arduino like a shield, and has 4 motor outputs and 4 sensor inputs. 
+The controller board plugs into an Arduino like a shield, and has 4 motor outputs and 4 sensor inputs.
+
+<img src="images/electronics/shield.gif" alt="animation of controller being plugged into an Arduino" />
+
+Here's what everything on the controller board is for:
 
 <img src="images/electronics/controllerLabeled.jpg" alt="the components of the controller board" />
 
