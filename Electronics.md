@@ -74,6 +74,8 @@ The sensor pins are configured to enable the internal pull-ups, so they can be c
 
 As an image, that looks like:
 
+<img src="images/electronics/basicIo_bb.png" alt="Wiring diagram" />
+
 (Note: 12V power to the motor driver boards isn't shown, nor are the details of the sensors since those are up to you)
 
 Configure the code to use "basic IO" mode by updating these values in the main sketch:
