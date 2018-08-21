@@ -1,3 +1,4 @@
+# PCB
 There are two custom electronics components: the home-position sensor board and the controller/driver board. 
 
 But even though there are two separate circuits, they're both laid out on a *single PCB design*. This way you can order a bunch of identical boards (to save money) and build each into either a sensor or controller board depending which components you solder up. The PCB can act as either as a single controller board, or 2 sensor boards if you split it down the middle.
@@ -50,3 +51,34 @@ The main difference between the boards is which connectors are populated.
 - The "A" design is the only one with components soldered to the underside (the pin headers that plug into the Arduino) and it lacks the "Expansion in" connector of the B/C designs. It also has a motor power input connector.
 - The "B" design has both an "Expansion in" and "Expansion out" connector, but does not have a power input connector (motor power is provided via the expansion ribbon cable). It also omits the larger 100uF filter capacitor on the 5V logic line, since it would likely be redundant with the one on the "A" board
 - The "C" design is identical to the "B" design, but lacks the "Expansion out" connector since it's the end of the chain.
+
+# Basic Prototyping [Alternative electronics approach]
+It isn't necessary to order the custom driver/sensor PCB to get a few splitflap modules working, though I would recommend it if you'd like to have any kind of semi-permanent display. The custom PCB enables more splitflap modules to be controlled by a single Arduino (up to 12 compared to just 3), makes wires much more manageable (everything is integrated into the PCB instead of having to wire up a separate motor driver per module), and makes it much easier to mount and adjust the home-position sensor.
+
+With those caveats out of the way, here's how you can primitively test a splitflap module without building a PCB. You'll need:
+- Arduino Uno (or equivalent)
+- 12V 28BYJ-48 Motor **with ULN2003A-based driver board** (the driver board is commonly included with the motors. Note that the driver board is *NOT* necessary when using the custom PCB below; the custom PCB has integrated driver circuitry)
+- Some kind of IR reflectance sensor you can attach to the inside wall and adjust to detect the spool's home position hole (this is normally an SMD GP2S60 attached to a sensor PCB, but that's likely way too small to solder wires to directly if you don't have the PCB. A through-hole QRE1113 may work, but hasn't been tested). You can also omit this if you just want to test the modules in open-loop mode, but that means you'll need to manually calibrate the home position of every module every time you turn it on, and it won't be able to detect/correct any errors.
+
+The wiring should be as follows (from [basic_io_config.h](https://github.com/scottbez1/splitflap/blob/4a797a385efdf51649ecae620c819b7a86b21bc7/arduino/splitflap/basic_io_config.h#L32)):
+```
+// Motor A: PD4-7 = pins 4-7
+// Motor B: PB0-3 = pins 8-11
+// Motor C: PC0-3 = pins A0-A3
+
+// Sensor A: PB4 = pin 12
+// Sensor B: PC4 = pin A4
+// Sensor C: PC5 = pin A5
+``` 
+The sensor pins are configured to enable the internal pull-ups, so they can be connected directly to the phototransistor's Emitter pin without requiring an external pull-up resistor.
+
+As an image, that looks like:
+
+(Note: 12V power to the motor driver boards isn't shown, nor are the details of the sensors since those are up to you)
+
+Configure the code to use "basic IO" mode by updating these values in the main sketch:
+```
+#define NUM_MODULES (3)
+#define NEOPIXEL_DEBUGGING_ENABLED false
+#define SPI_IO false
+```
