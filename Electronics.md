@@ -96,7 +96,7 @@ When chaining controller boards, they're built in 3 slightly different variants 
 
 The main difference between the boards is which connectors are populated.
 - The "A" design is the only one with components soldered to the underside (the pin headers that plug into the Arduino) and it lacks the "Expansion in" connector of the B/C designs. It also has a motor power input connector.
-- The "B" design has both an "Expansion in" and "Expansion out" connector, but does not have a power input connector (motor power is provided via the expansion ribbon cable). It also omits the larger 100uF filter capacitor on the 5V logic line, since it would likely be redundant with the one on the "A" board
+- The "B" design has both an "Expansion in" and "Expansion out" connector, but does not need a power input connector (motor power is provided via the expansion ribbon cable). You can optionally omit the larger 100uF filter capacitor on the 5V logic line, since it's likely redundant with the one on the "A" board
 - The "C" design is identical to the "B" design, but lacks the "Expansion out" connector since it's the end of the chain.
 
 
@@ -142,5 +142,5 @@ When chaining controller boards, they're built in 3 slightly different variants 
 
 The main difference between the boards is which connectors are populated.
 - The "A" design is the only one with components soldered to the underside (the pin headers that plug into the Arduino) and it lacks the "Expansion in" connector of the B/C designs. It also has a motor power input connector.
-- The "B" design has both an "Expansion in" and "Expansion out" connector, but does not have a power input connector (motor power is provided via the expansion ribbon cable). It also omits the larger 100uF filter capacitor on the 5V logic line, since it would likely be redundant with the one on the "A" board
+- The "B" design has both an "Expansion in" and "Expansion out" connector, but does not need a power input connector (motor power is provided via the expansion ribbon cable). You can optionally omit the larger 100uF filter capacitor on the 5V logic line, since it's likely redundant with the one on the "A" board
 - The "C" design is identical to the "B" design, but lacks the "Expansion out" connector since it's the end of the chain.
