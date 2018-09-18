@@ -2,6 +2,23 @@ Applying the letter stickers to each of the 40 flaps is a painstaking, slow proc
 
 [![video time-lapse](images/flaps/timeLapseThumbnail.jpg)](https://www.youtube.com/watch?v=N_ifOY9FLs8)
 
+**Note:** I've since discovered a better way of applying letter stickers - see [New Instructions](#new-instructions). The [Old Instructions](#old-instructions) are still included below, but no longer recommended.
+
+## New Instructions
+See the video here for a demonstration of this technique:
+https://twitter.com/scottbez1/status/1005669675319955457
+
+This method is a lot less stressful and offers much better alignment than the older method.
+
+1. Tape down old credit cards or hotel keycards so they form a U-shaped jig that cradles 2 flaps. Place 2 blank flaps into that jig. (Optionally tape another card or piece of paper that covers the bottom 3/16 inch (4.76mm) of the bottom flap -- this serves as a baseline for aligning the stickers)
+1. Using food storage cling wrap applied tightly over a clear container, place the letter sticker **upside down** (sticky side UP) on the cling wrap. It should be attracted to the cling wrap because of static electricity, which will allow us to flip the whole thing over without the sticker falling off.
+1. Flip the container+cling wrap+sticker over, and looking through the clear container and cling wrap, align the letter onto the 2 flaps (using the optional baseline alignment guide mentioned above, if you have it). Press the container down so the sticker adheres to the flaps and remove the container.
+1. Using your finger, press down all over the letter sticker to ensure it's adhered and there are no air bubbles.
+1. Cut the letter sticker in half along the gap between the 2 flaps.
+1. Remove the bottom flap from the jig and set aside. Take the top flap and flip down so it's in the place of the bottom flap, and place a new blank flap in the top position.
+1. Repeat steps 2-6 with the next letter sticker.
+
+## Old Instructions
 
 I've found it's easiest to keep the order correct by starting with all but two of the (empty) flaps already on the spool. You can add/remove flaps on the spool by gently squeezing the flap so the middle of the flap bows away from the spool's center: hold your index finger in a cup shape underneath the flap so only the flap's edges touch your finger, and then press your thumb into the center so the flap bends to follow the contour of your index finger. This will cause the pins to move inward enough to slide the flap into or out of place:
 
