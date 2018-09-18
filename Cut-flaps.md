@@ -34,4 +34,6 @@ Do this with 20 cards to get 40 half-cards. Then take each half-card and use the
 
 <img src="images/flaps/clipCard.jpg" width="320" alt="clipping card with diagonal cutters" /> <img src="images/flapCuttingJig/flaps.jpg" width="320" alt="final cut flaps" />
 
-(If you're interested in more precise dimensions for the flaps and cutouts and the reasoning behind those values, see the discussion here: https://github.com/scottbez1/splitflap/issues/8)
+If you're interested in more precise dimensions for the flaps and cutouts and the reasoning behind those values, see the discussion here: https://github.com/scottbez1/splitflap/issues/8
+
+If you'd like to save yourself some time, an alternative to cutting your own flaps is to purchase pre-cut flaps that I've had professionally made, [available on Tindie](https://www.tindie.com/products/scottbez1/blank-split-flap-display-flaps/). Purchasing pre-cut flaps from me will also help fund the continued development of this open-source project.
