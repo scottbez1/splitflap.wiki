@@ -113,8 +113,9 @@ The controller board plugs into an Arduino like a shield, and has 4 motor output
 The hall-effect sensor on each module lines up with a magnet in the flap spool and detects each time the spool does a full rotation past the "home" position. The recommended approach to mounting the hall-effect sensor is to use a breakout board PCB, which holds the sensor securely and allows you to easily fine-tune its position for calibration. However, since ordering a second PCB design may be cost-prohibitive to a hobbyist making just a few modules, there are [alternative instructions for using the hall-effect sensor without a PCB](#sensor-board-alternative) below.
 
 ## Building a sensor board
-The sensor board is a really basic breakout board for mounting a hall-effect magnetic sensor. 
-(Instructions coming soon)
+The sensor board is a really basic breakout board for mounting a hall-effect magnetic sensor. These custom PCBs can be ordered on SeeedStudio in bulk (200 for ~$25), or if you don't need quite so many, can be purchased as a pack of 4 [on Tindie](https://www.tindie.com/products/scottbez1/hall-effect-breakout-pcbs-for-splitflap-display/) for $4.
+
+(Assembly instructions coming soon)
 
 <a href="https://pbs.twimg.com/media/DmTVfzGVAAANTmg.jpg:large"><img src="https://pbs.twimg.com/media/DmTVfzGVAAANTmg.jpg" height="200" alt="Completed sensor board with AH3391Q sensor" /></a>
 <a href="https://pbs.twimg.com/media/DmTVgvyVsAAv461.jpg:large"><img src="https://pbs.twimg.com/media/DmTVgvyVsAAv461.jpg" height="200" alt="Completed sensor board with AH3391Q sensor" /></a>
