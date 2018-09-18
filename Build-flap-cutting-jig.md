@@ -1,8 +1,10 @@
 Each of the flaps in the unit need to have a notch cut out of both sides to create a "pin" that fits into the flap spool and allows it to flip freely.
 
+(If this sounds tedious, I'll admit that it is, but it's definitely the cheapest way to create flaps at the moment. If you'd like to save yourself some time while also helping support continued development of this project, an alternative is to purchase pre-cut flaps that I've had professionally made, [available on Tindie](https://www.tindie.com/products/scottbez1/blank-split-flap-display-flaps/).)
+
 <img src="images/flapCuttingJig/flaps.jpg" width="320" alt="flap with notches cut" />
 
-This needs to be done consistently for all 40 flaps, so we'll first create a jig for the [badge slot punch](http://www.amazon.com/gp/product/B009YDRRB4) to hold the flap in a precise position while cutting it.
+The notch cut-outs need to be done consistently for all 40 flaps, so we'll first create a jig for the [badge slot punch](http://www.amazon.com/gp/product/B009YDRRB4) to hold a flap in a precise position while cutting it.
 
 The jig can either be created by hand using a PVC card, or, if you have a 3d printer, can simply be printed ([see below](#3d-printing-a-jig))
 
