@@ -5,8 +5,11 @@ Applying the letter stickers to each of the 40 flaps is a painstaking, slow proc
 **Note:** I've since discovered a better way of applying letter stickers - see [New Instructions](#new-instructions). The [Old Instructions](#old-instructions) are still included below, but no longer recommended.
 
 ## New Instructions
-See the video here for a demonstration of this technique:
-https://twitter.com/scottbez1/status/1005669675319955457
+
+Watch the [youtube video](https://www.youtube.com/watch?v=3lFECISLwyI):
+
+<a href="https://www.youtube.com/watch?v=3lFECISLwyI"><img src="https://img.youtube.com/vi/3lFECISLwyI/mqdefault.jpg" /></a>
+
 
 This method is a lot less stressful and offers much better alignment than the older method.
 
