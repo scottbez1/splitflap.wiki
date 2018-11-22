@@ -1,3 +1,10 @@
+# Gearless designs (v0.5 or v0.4)
+
+Watch the [youtube video](https://www.youtube.com/watch?v=zHM8W6Rm2i4):
+
+<a href="https://www.youtube.com/watch?v=zHM8W6Rm2i4"><img src="https://img.youtube.com/vi/zHM8W6Rm2i4/mqdefault.jpg" /></a>
+
+# Older designs with gears
 All of the parts will arrive as a single laser cut sheet:
 
 <img src="images/assembly/laserSheet.jpg" width="320" alt="sheet of laser cut parts" />
