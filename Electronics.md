@@ -1,9 +1,8 @@
-As of 9/4/2018, the sensor electronics have changed, from an IR reflectance sensor to a hall-effect magnetic sensor. Please make sure you follow the appropriate directions below. There are currently 2 versions of the electronics and an alternative non-custom-PCB design that you may want to use:
+As of 9/4/2018 (release v0.5 or newer), the sensor electronics have changed, from an IR reflectance sensor to a hall-effect magnetic sensor. Please make sure you follow the appropriate directions below. There are currently 2 versions of the electronics and an alternative non-custom-PCB design that you may want to use:
 
 - [Basic Prototyping](#basic-prototyping-alternative-electronics-approach) - this avoids the need to order custom PCBs and allows you to test up to 3 split-flap modules with an Arduino
-- [v0.3 ("old") Electronics](#v03-old-electronics) - Most common/recommended for now, until the "new" electronics are stabilized
-- ["New" Electronics (hall-effect sensor)](#new-electronics) - uses a hall-effect sensor rather than an IR reflectance sensor. This is the design that's found on the `master` branch but has not been part of an official release yet.
-
+- [v0.5 "New" Electronics (hall-effect sensor)](#new-electronics) - uses a hall-effect sensor rather than an IR reflectance sensor. This is the latest, recommended design.
+- [v0.3 ("old") Electronics](#v03-old-electronics) - here for archival purposes. Not recommended for new builds.
 
 ***
 
@@ -40,6 +39,47 @@ Configure the code to use "basic IO" mode by updating these values in the main s
 #define NEOPIXEL_DEBUGGING_ENABLED false
 #define SPI_IO false
 ```
+
+***
+
+
+# New Electronics
+These instructions are for the "new" electronics design from the [v0.5 release](https://github.com/scottbez1/splitflap/releases/tag/v0.5).
+
+There are two distinct electronics components: the home-position sensor board and the controller/driver board.
+
+The controller board plugs into an Arduino like a shield, and has 4 motor outputs and 4 sensor inputs.
+
+<img src="images/electronics/shield.gif" alt="animation of controller being plugged into an Arduino" />
+
+The hall-effect sensor on each module lines up with a magnet in the flap spool and detects each time the spool does a full rotation past the "home" position. The recommended approach to mounting the hall-effect sensor is to use a breakout board PCB, which holds the sensor securely and allows you to easily fine-tune its position for calibration. However, since ordering a second PCB design may be cost-prohibitive to a hobbyist making just a few modules, there are [alternative instructions for using the hall-effect sensor without a PCB](#sensor-board-alternative) below.
+
+## Building a sensor board
+The sensor board is a really basic breakout board for mounting a hall-effect magnetic sensor. These custom PCBs can be ordered on SeeedStudio in bulk (200 for ~$25), or if you don't need quite so many, can be purchased as a pack of 4 [on Tindie](https://www.tindie.com/products/scottbez1/hall-effect-breakout-pcbs-for-splitflap-display/) for $4.
+
+Watch the assembly tutorial [youtube video](https://www.youtube.com/watch?v=vQMnWK6PwJ0):
+
+<a href="https://www.youtube.com/watch?v=vQMnWK6PwJ0"><img src="https://img.youtube.com/vi/vQMnWK6PwJ0/mqdefault.jpg" /></a>
+
+
+<a href="https://pbs.twimg.com/media/DmTVfzGVAAANTmg.jpg:large"><img src="https://pbs.twimg.com/media/DmTVfzGVAAANTmg.jpg" height="200" alt="Completed sensor board with AH3391Q sensor" /></a>
+<a href="https://pbs.twimg.com/media/DmTVgvyVsAAv461.jpg:large"><img src="https://pbs.twimg.com/media/DmTVgvyVsAAv461.jpg" height="200" alt="Completed sensor board with AH3391Q sensor" /></a>
+<a href="https://pbs.twimg.com/media/DmTVhTDUcAAULmA.jpg:large"><img src="https://pbs.twimg.com/media/DmTVhTDUcAAULmA.jpg" height="200" alt="Side view of installed sensor board" /></a>
+<a href="https://pbs.twimg.com/media/DmTVh8tUYAARFr0.jpg:large"><img src="https://pbs.twimg.com/media/DmTVh8tUYAARFr0.jpg" height="200" alt="Side view of installed sensor board" /></a>
+
+
+## Sensor board alternative
+If you'd like to mount the hall-effect sensor without a sensor PCB, you can do so by **swapping the 5V and GND pins of the servo cable** and then simply plugging the sensor into the cable's connector.
+(Improved description and photos coming soon) 
+
+<a href="https://pbs.twimg.com/media/DmTVjZUUYAAo6kJ.jpg:large"><img src="https://pbs.twimg.com/media/DmTVjZUUYAAo6kJ.jpg" height="200" alt="Sensor plugged into cable" /></a>
+<a href="https://pbs.twimg.com/media/DmTVjoXVAAASQ_Z.jpg:large"><img src="https://pbs.twimg.com/media/DmTVjoXVAAASQ_Z.jpg" height="200" alt="Sensor installed" /></a>
+
+## Building a controller board
+
+Follow the [instructions here](https://paper.dropbox.com/doc/Splitflap-Kit-v0.5v1.0-Instructions--ASQDu1uoa6n4_t1pva1bM1MgAg-bxXJlke5ROmamcx4OH44r#:uid=074328482388852993051102&h2=3.-Driver-PCB-Assembly)
+
+(Video coming soon!)
 
 ***
 
@@ -84,53 +124,6 @@ The controller board plugs into an Arduino like a shield, and has 4 motor output
 
 <img src="images/electronics/shield.gif" alt="animation of controller being plugged into an Arduino" />
 
-Here's what everything on the controller board is for:
-
-<img src="images/electronics/controllerLabeled.jpg" alt="the components of the controller board" />
-
-The controller board also has an expansion connector, which allows another controller board to be connected for 4 additional outputs/inputs, and another controller can be chained to that board for still another 4 more outputs/inputs, making a total of 12 modules controllable from a single Arduino.
-
-When chaining controller boards, they're built in 3 slightly different variants - the "A" design plugs into the Arduino directly and can optionally have a "B" design connected via its expansion port. Likewise, the "B" design can optionally have a "C" design connected via the expansion port.
-
-<img src="images/electronics/controllerVariants.jpg" alt="controller board variants" />
-
-The main difference between the boards is which connectors are populated.
-- The "A" design is the only one with components soldered to the underside (the pin headers that plug into the Arduino) and it lacks the "Expansion in" connector of the B/C designs. It also has a motor power input connector.
-- The "B" design has both an "Expansion in" and "Expansion out" connector, but does not need a power input connector (motor power is provided via the expansion ribbon cable). You can optionally omit the larger 100uF filter capacitor on the 5V logic line, since it's likely redundant with the one on the "A" board
-- The "C" design is identical to the "B" design, but lacks the "Expansion out" connector since it's the end of the chain.
-
-
-***
-
-
-# New Electronics
-There are two distinct electronics components: the home-position sensor board and the controller/driver board.
-
-The controller board plugs into an Arduino like a shield, and has 4 motor outputs and 4 sensor inputs.
-
-<img src="images/electronics/shield.gif" alt="animation of controller being plugged into an Arduino" />
-
-The hall-effect sensor on each module lines up with a magnet in the flap spool and detects each time the spool does a full rotation past the "home" position. The recommended approach to mounting the hall-effect sensor is to use a breakout board PCB, which holds the sensor securely and allows you to easily fine-tune its position for calibration. However, since ordering a second PCB design may be cost-prohibitive to a hobbyist making just a few modules, there are [alternative instructions for using the hall-effect sensor without a PCB](#sensor-board-alternative) below.
-
-## Building a sensor board
-The sensor board is a really basic breakout board for mounting a hall-effect magnetic sensor. These custom PCBs can be ordered on SeeedStudio in bulk (200 for ~$25), or if you don't need quite so many, can be purchased as a pack of 4 [on Tindie](https://www.tindie.com/products/scottbez1/hall-effect-breakout-pcbs-for-splitflap-display/) for $4.
-
-(Assembly instructions coming soon)
-
-<a href="https://pbs.twimg.com/media/DmTVfzGVAAANTmg.jpg:large"><img src="https://pbs.twimg.com/media/DmTVfzGVAAANTmg.jpg" height="200" alt="Completed sensor board with AH3391Q sensor" /></a>
-<a href="https://pbs.twimg.com/media/DmTVgvyVsAAv461.jpg:large"><img src="https://pbs.twimg.com/media/DmTVgvyVsAAv461.jpg" height="200" alt="Completed sensor board with AH3391Q sensor" /></a>
-<a href="https://pbs.twimg.com/media/DmTVhTDUcAAULmA.jpg:large"><img src="https://pbs.twimg.com/media/DmTVhTDUcAAULmA.jpg" height="200" alt="Side view of installed sensor board" /></a>
-<a href="https://pbs.twimg.com/media/DmTVh8tUYAARFr0.jpg:large"><img src="https://pbs.twimg.com/media/DmTVh8tUYAARFr0.jpg" height="200" alt="Side view of installed sensor board" /></a>
-
-
-## Sensor board alternative
-If you'd like to mount the hall-effect sensor without a sensor PCB, you can do so by **swapping the 5V and GND pins of the servo cable** and then simply plugging the sensor into the cable's connector.
-(Improved description and photos coming soon) 
-
-<a href="https://pbs.twimg.com/media/DmTVjZUUYAAo6kJ.jpg:large"><img src="https://pbs.twimg.com/media/DmTVjZUUYAAo6kJ.jpg" height="200" alt="Sensor plugged into cable" /></a>
-<a href="https://pbs.twimg.com/media/DmTVjoXVAAASQ_Z.jpg:large"><img src="https://pbs.twimg.com/media/DmTVjoXVAAASQ_Z.jpg" height="200" alt="Sensor installed" /></a>
-
-## Building a controller board
 Here's what everything on the controller board is for:
 
 <img src="images/electronics/controllerLabeled.jpg" alt="the components of the controller board" />
