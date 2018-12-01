@@ -1,7 +1,7 @@
 # Parts for v0.3
 ## Laser-cut parts
 (Work In Progress)
-* Download the stable design files from [[Releases]].
+* Download the stable design files from [Releases](https://github.com/scottbez1/splitflap/releases).
 * Go to [Ponoko](https://www.ponoko.com/) and sign up for an account.
 * Within your [Ponoko account](https://www.ponoko.com/make) page, click on the "My Factory" tab.
 * Click on "Make a new design" and upload the SVG file. 
@@ -45,7 +45,7 @@
 
 ### PCB
 
-* Download the stable design files from [[Releases]]
+* Download the stable design files from [Releases](https://github.com/scottbez1/splitflap/releases)
 * Go to [Seeed Studio](https://www.seeedstudio.com/fusion_pcb.html)
 * Upload pcb_gerber.zip
 * Options will either remain as default, or be automatically populated. 
