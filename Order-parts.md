@@ -1,4 +1,18 @@
+# NOTE
+
+**IMPORTANT NOTE:** The instructions in this wiki have been provided by the community. Please make sure you have manually reviewed each design file and understand the purpose of all parts (including _every component in the bill of materials!_) before ordering or you may end up with incorrect, incompatible, or incomplete parts. If you have any questions about what to order, please reach out to me (Scott) over email and I'm more than happy to provide assistance - you can find my email in the commit history of the repo.
+
+Progress is being made towards the [v1.0 milestone](https://github.com/scottbez1/splitflap/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0), which includes a plan for clear documentation on ordering and construction; however, in the meantime, the design has been changing too frequently to keep this documentation fully up to date, so be warned that there may be inaccuracies, assumptions, or missing details that may limit their usefulness.
+
+# Parts for v0.5/v1.0
+
+Documentation coming soon. Follow the [v1.0 milestone](https://github.com/scottbez1/splitflap/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0) in the issue tracker for updates.
+
+
 # Parts for v0.3
+
+(Note 2018-12-01: v0.3 is **not** the latest version of the design, and is not recommended for new builds)
+
 ## Laser-cut parts
 (Work In Progress)
 * Download the stable design files from [Releases](https://github.com/scottbez1/splitflap/releases).
