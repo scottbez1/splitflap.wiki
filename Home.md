@@ -5,6 +5,9 @@
 
 ## For the most up-to-date instructions, please see the [v0.5 ordering guide](https://paper.dropbox.com/doc/Ordering-Splitflap-v0.5--AS8OCZ~75DLuHBGHhxn94YAMAg-iCwwMo0hRkkAlwdutccWf) and the [v0.5 assembly instructions document](https://paper.dropbox.com/doc/Splitflap-Kit-v0.5v1.0-Instructions--ASQDu1uoa6n4_t1pva1bM1MgAg-bxXJlke5ROmamcx4OH44r).
 
+## Did you build a split-flap display? Share it with others in the [split-flap maker gallery](https://paper.dropbox.com/doc/Split-flap-Maker-Gallery--AVCSZNcPMXH6Ew4qaHspgsaWAg-ZLd5c17ZVwEDRfNgZR2n7)!
+
+---
 
 The older instructions are still available below, but the Paper documents linked above will be updated more frequently (it's easier to include rich media content there than on this wiki).
 
