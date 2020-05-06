@@ -1,6 +1,6 @@
 To keep the cost down, this design uses the widely available 28byj-48 geared stepper motors. These are super cheap and easy to find, and also don't require an expensive stepper motor driver! The [unipolar](https://en.wikipedia.org/wiki/Stepper_motor#Unipolar_motors) design and low current draw mean they can be driven by a simple ULN2003 darlington array.
 
-However, there are actually _a number of different motor configurations_ that all go by the exact same "28byj-48" model number! Graham Wideman has posted a [bunch of detailed notes](https://grahamwideman.wikispaces.com/Motors-+28BYJ-48+Stepper+motor+notes) on these motors which are worth a read, and my own notes are below.
+However, there are actually _a number of different motor configurations_ that all go by the exact same "28byj-48" model number! Graham Wideman has posted a [bunch of detailed notes](http://web.archive.org/web/20180528105141/http://grahamwideman.wikispaces.com/Motors-+28BYJ-48+Stepper+motor+notes) on these motors which are worth a read, and my own notes are below.
 
 I originally used the most common 5V variety, but later switched to a 12V version which seems to have better torque.
 
