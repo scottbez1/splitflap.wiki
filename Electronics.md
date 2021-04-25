@@ -25,15 +25,17 @@ The wiring should be as follows (from [basic_io_config.h](https://github.com/sco
 // Sensor B: PC4 = pin A4
 // Sensor C: PC5 = pin A5
 ``` 
-The sensor pins are configured to enable the internal pull-ups, so they can be connected directly to the phototransistor's Emitter pin without requiring an external pull-up resistor.
+The sensor pins are configured to enable the internal pull-ups, so they can be connected directly to the sensor's output pin (pin 3) without requiring an external pull-up resistor.
 
 As an image, that looks like:
 
 <img src="images/electronics/basicIo_bb.png" alt="Wiring diagram" />
 
-(Note: 12V power to the motor driver boards isn't shown, nor are the details of the sensors since those are up to you)
+(Note: 12V power to the motor driver boards isn't shown, nor are the details of the sensors)
 
-Configure the code to use "basic IO" mode by updating these values in the main sketch:
+When using PlatformIO (recommended, with VSCode), use the `uno-direct` target to upload the program.
+
+If you are using the Arduino IDE (not recommended), you'll need to manually configure the code to use "basic IO" mode by updating these values in config.h:
 ```
 #define NUM_MODULES (3)
 #define NEOPIXEL_DEBUGGING_ENABLED false
