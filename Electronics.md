@@ -15,15 +15,15 @@ With those caveats out of the way, here's how you can primitively test a splitfl
 - 12V 28BYJ-48 Motor **with ULN2003A-based driver board** (the driver board is commonly included with the motors. Note that the driver board is *NOT* necessary when using the custom PCB below; the custom PCB has integrated driver circuitry)
 - A hall-effect sensor you can attach to the inside wall and adjust to detect the spool's home position hole. The AH3391Q is recommended (some alternatives are listed [here](https://paper.dropbox.com/doc/Ordering-Splitflap-v0.5--AyX0CaA5I5FXdgb_a3BwavhkAg-iCwwMo0hRkkAlwdutccWf#:uid=208432476954547676829878&h2=Hall-effect-sensor-options) - note that hall sensors marketed as "low power" generally _will not work_ in this application due to a low sampling rate). You can also omit this if you just want to test the modules in open-loop mode, but that means you'll need to manually calibrate the home position of every module every time you turn it on, and it won't be able to detect/correct any errors.
 
-The wiring should be as follows (from [basic_io_config.h](https://github.com/scottbez1/splitflap/blob/4a797a385efdf51649ecae620c819b7a86b21bc7/arduino/splitflap/basic_io_config.h#L32)):
+The wiring should be as follows (from [basic_io_config.h](https://github.com/scottbez1/splitflap/blob/5cd84047d43c4de3d75b9bd2b4ca8b6b36cd3de5/arduino/splitflap/Splitflap/src/basic_io_config.h#L28-L34)):
 ```
-// Motor A: PD4-7 = pins 4-7
-// Motor B: PB0-3 = pins 8-11
-// Motor C: PC0-3 = pins A0-A3
+  // Motor A: PB0-3 = pins 8-11
+  // Motor B: PD4-7 = pins 4-7
+  // Motor C: PC0-3 = pins A0-A3
 
-// Sensor A: PB4 = pin 12
-// Sensor B: PC4 = pin A4
-// Sensor C: PC5 = pin A5
+  // Sensor A: PB4 = pin 12
+  // Sensor B: PC4 = pin A4
+  // Sensor C: PC5 = pin A5
 ``` 
 The sensor pins are configured to enable the internal pull-ups, so they can be connected directly to the sensor's output pin (pin 3) without requiring an external pull-up resistor.
 
