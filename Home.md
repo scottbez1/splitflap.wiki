@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 # Building your own split-flap display
 
 <a href="https://www.youtube.com/watch?v=wuriphgWN40"><img src="https://github.com/scottbez1/splitflap/wiki/images/assembledAnimation.gif" alt="assembled animation" /></a> <img src="https://github.com/scottbez1/splitflap/wiki/images/assembled.jpg" height="320" alt="assembled enclosure" /> 
