@@ -47,7 +47,7 @@ If you have a 3d printer, you can print a jig model rather than creating the jig
 
 <img src="images/flapCuttingJig/printedJig1.jpg" width="320" alt="3d-printed jig" />
 
-To print this jig, open [3d/punch_jig.scad](https://github.com/scottbez1/splitflap/blob/master/3d/punch_jig.scad), render it and export to an STL file. You can use your slicer of choice to prepare the model for 3d printing.
+To print this jig, open [3d/punch_jig.scad](https://github.com/scottbez1/splitflap/blob/master/3d/tools/punch_jig.scad), render it and export to an STL file. You can use your slicer of choice to prepare the model for 3d printing.
 
 <img src="images/flapCuttingJig/printedJig2.jpg" width="320" alt="3d-rinted jig" /> <img src="images/flapCuttingJig/printedJigModel.png" width="320" alt="Model of the 3d printed jig" />
 
