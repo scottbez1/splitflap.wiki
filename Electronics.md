@@ -1,11 +1,13 @@
-As of 9/4/2018 (release v0.5 or newer), the sensor electronics have changed, from an IR reflectance sensor to a hall-effect magnetic sensor. Please make sure you follow the appropriate directions below. There are currently 2 versions of the electronics and an alternative non-custom-PCB design that you may want to use:
+There have been a number of different electronics designs for this project over the years. The "Chainlink" system ([described](https://github.com/scottbez1/splitflap#chainlink-electronics) in the main project README) is the currently recommended design, which is scalable up to very large displays (100+ modules).
+
+However, if you're just interested in testing a single module, this page also has instructions on using an Arduino Uno to validate your splitflap module without needing a custom PCB - jump to the [Basic Prototyping](#basic-prototyping-alternative-electronics-approach) section.
 
 - [Basic Prototyping](#basic-prototyping-alternative-electronics-approach) - this avoids the need to order custom PCBs and allows you to test up to 3 split-flap modules with an Arduino
-- [v0.5 "New" Electronics (hall-effect sensor)](#new-electronics) - uses a hall-effect sensor rather than an IR reflectance sensor. This is the latest, recommended design.
+- [Chainlink System](https://github.com/scottbez1/splitflap#chainlink-electronics) - this is a scalable system that uses an ESP32 to control many modules with a chained set of driver PCBs. This is the current recommended design.
+- [v0.5 "Classic Controller" Electronics (hall-effect sensor)](#classic-controller-electronics) - uses a hall-effect sensor rather than an IR reflectance sensor, and fits as a "shield" on an Arduino Uno. Not recommended for new builds.
 - [v0.3 ("old") Electronics](#v03-old-electronics) - here for archival purposes. Not recommended for new builds.
 
 ***
-
 
 # Basic Prototyping [Alternative electronics approach]
 It isn't necessary to order the custom driver/sensor PCB to get a few splitflap modules working, though I would recommend it if you'd like to have any kind of semi-permanent display. The custom PCB enables more splitflap modules to be controlled by a single Arduino (up to 12 compared to just 3), makes wires much more manageable (everything is integrated into the PCB instead of having to wire up a separate motor driver per module), and makes it much easier to mount and adjust the home-position sensor.
@@ -43,10 +45,10 @@ If you are using the Arduino IDE (not recommended), you'll need to manually conf
 ```
 
 ***
+# Archive
 
-
-# New Electronics
-These instructions are for the "new" electronics design from the [v0.5 release](https://github.com/scottbez1/splitflap/releases/tag/v0.5).
+## Classic Controller Electronics
+These instructions are for the "Classic Constroller" electronics design from the [v0.5 release](https://github.com/scottbez1/splitflap/releases/tag/v0.5).
 
 There are two distinct electronics components: the home-position sensor board and the controller/driver board.
 
@@ -56,7 +58,7 @@ The controller board plugs into an Arduino like a shield, and has 4 motor output
 
 The hall-effect sensor on each module lines up with a magnet in the flap spool and detects each time the spool does a full rotation past the "home" position. The recommended approach to mounting the hall-effect sensor is to use a breakout board PCB, which holds the sensor securely and allows you to easily fine-tune its position for calibration. However, since ordering a second PCB design may be cost-prohibitive to a hobbyist making just a few modules, there are [alternative instructions for using the hall-effect sensor without a PCB](#sensor-board-alternative) below.
 
-## Building a sensor board
+### Building a sensor board
 The sensor board is a really basic breakout board for mounting a hall-effect magnetic sensor. These custom PCBs can be ordered on SeeedStudio in bulk (200 for ~$25), or if you don't need quite so many, can be purchased as a pack of 4 [on Tindie](https://www.tindie.com/products/scottbez1/hall-effect-breakout-pcbs-for-splitflap-display/) for $4.
 
 Watch the assembly tutorial [youtube video](https://www.youtube.com/watch?v=vQMnWK6PwJ0):
@@ -70,14 +72,14 @@ Watch the assembly tutorial [youtube video](https://www.youtube.com/watch?v=vQMn
 <a href="https://pbs.twimg.com/media/DmTVh8tUYAARFr0.jpg:large"><img src="https://pbs.twimg.com/media/DmTVh8tUYAARFr0.jpg" height="200" alt="Side view of installed sensor board" /></a>
 
 
-## Sensor board alternative
+### Sensor board alternative
 If you'd like to mount the hall-effect sensor without a sensor PCB, you can do so by **swapping the 5V and GND pins of the servo cable** and then simply plugging the sensor into the cable's connector.
 (Improved description and photos coming soon) 
 
 <a href="https://pbs.twimg.com/media/DmTVjZUUYAAo6kJ.jpg:large"><img src="https://pbs.twimg.com/media/DmTVjZUUYAAo6kJ.jpg" height="200" alt="Sensor plugged into cable" /></a>
 <a href="https://pbs.twimg.com/media/DmTVjoXVAAASQ_Z.jpg:large"><img src="https://pbs.twimg.com/media/DmTVjoXVAAASQ_Z.jpg" height="200" alt="Sensor installed" /></a>
 
-## Building a controller board
+### Building a controller board
 
 Follow the [instructions here](https://paper.dropbox.com/doc/Splitflap-Kit-v0.5v1.0-Instructions--ASQDu1uoa6n4_t1pva1bM1MgAg-bxXJlke5ROmamcx4OH44r#:uid=074328482388852993051102&h2=3.-Driver-PCB-Assembly)
 
@@ -85,7 +87,7 @@ Follow the [instructions here](https://paper.dropbox.com/doc/Splitflap-Kit-v0.5v
 
 ***
 
-# v0.3 (old) Electronics
+## v0.3 (old) Electronics
 These instructions are for the "old" electronics design from the [v0.3 release](https://github.com/scottbez1/splitflap/releases/tag/v0.3).
 
 There are two custom electronics components: the home-position sensor board and the controller/driver board. 
